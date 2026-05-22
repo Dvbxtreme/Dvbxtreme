@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://www.dvbxtreme.com.pl/icons/logo.svg" alt="X-DEV Logo" width="80" />
+  <img src="https://www.dvbxtreme.com.pl/icons/icon.svg" alt="X-DEV Logo" width="80" />
   <h1 align="center">X-DEV / Dvbxtreme Sp. z o.o.</h1>
   <p align="center">
     <strong>Software House | Tworzymy cyfrowe rozwiązania dla biznesu</strong>
